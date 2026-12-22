@@ -45,7 +45,7 @@ jobs:
     timeout-minutes: 15
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/dragonminded/libdragon:preview
+      image: ghcr.io/n64brew/realitydevkit:latest
     steps:
       - uses: actions/checkout@v6
       - name: Install prerequisites
@@ -57,7 +57,7 @@ jobs:
         run: |
           REAL_DIR=`pwd`
           cd /tmp
-          git clone -b preview https://github.com/DragonMinded/libdragon.git --depth=1
+          git clone -b preview https://github.com/n64brew/realitydevkit.git --depth=1
           cd libdragon
           make install -j $(nproc)
           make tools-install -j $(nproc)
