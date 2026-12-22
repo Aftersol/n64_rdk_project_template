@@ -4,13 +4,13 @@ Description of a project
 
 ## Requirements
 
-- [Libdragon Preview branch](https://github.com/DragonMinded/libdragon/tree/preview)
+- [Reality Development Kit Preview branch](https://github.com/n64brew/realitydevkit/tree/preview)
 - MIPS64 C/C++ compiler
 - Make
 
 ## How to Build
 This tutorial assumes you have your N64 Toolchain set up including GCC for MIPS64.
-[Make sure you are on the preview branch of libdragon.](https://github.com/DragonMinded/libdragon/tree/preview)
+[Make sure you are on the preview branch of Reality Development Kit.](https://github.com/n64brew/realitydevkit/tree/preview)
 
 Clone this repository with `--recurse-submodules` or if you haven't run:
 
@@ -19,14 +19,14 @@ Clone this repository with `--recurse-submodules` or if you haven't run:
 git submodule update --init
 ```
 ---
-Initialize libdragon:
+Initialize Reality Development Kit Preview:
 ```bash
-libdragon init
+realitydevkit init
 ```
 Then run make to build this project:
 
 ```bash
-libdragon make
+realitydevkit make
 ```
 
 ---
