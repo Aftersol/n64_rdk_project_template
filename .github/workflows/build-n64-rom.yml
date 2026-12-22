@@ -58,7 +58,7 @@ jobs:
           REAL_DIR=`pwd`
           cd /tmp
           git clone -b preview https://github.com/n64brew/realitydevkit.git --depth=1
-          cd libdragon
+          cd realitydevkit
           make install -j $(nproc)
           make tools-install -j $(nproc)
           cd $REAL_DIR
